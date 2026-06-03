@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-17T13:46:46 EET" name="Default suite" finished-at="2026-05-17T13:46:59 EET" duration-ms="12708">
+    <groups>
+    </groups>
+    <test started-at="2026-05-17T13:46:46 EET" name="Default test" finished-at="2026-05-17T13:46:59 EET" duration-ms="12708">
+      <class name="testcase.Testcase1">
+        <test-method is-config="true" signature="test1()[pri:0, instance:testcase.Testcase1@299321e2]" started-at="2026-05-17T13:46:46 EET" name="test1" finished-at="2026-05-17T13:46:55 EET" duration-ms="8575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method signature="itTest()[pri:1, instance:testcase.Testcase1@299321e2]" started-at="2026-05-17T13:46:55 EET" name="itTest" finished-at="2026-05-17T13:46:55 EET" duration-ms="630" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- itTest -->
+        <test-method signature="tes2()[pri:2, instance:testcase.Testcase1@299321e2]" started-at="2026-05-17T13:46:55 EET" name="tes2" finished-at="2026-05-17T13:46:57 EET" duration-ms="1583" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tes2 -->
+        <test-method signature="StaticDropdown()[pri:3, instance:testcase.Testcase1@299321e2]" started-at="2026-05-17T13:46:57 EET" name="StaticDropdown" finished-at="2026-05-17T13:46:58 EET" duration-ms="1230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StaticDropdown -->
+        <test-method signature="Checkbox()[pri:4, instance:testcase.Testcase1@299321e2]" started-at="2026-05-17T13:46:58 EET" name="Checkbox" finished-at="2026-05-17T13:46:58 EET" duration-ms="147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Checkbox -->
+        <test-method signature="ElementDisplayedExample()[pri:9, instance:testcase.Testcase1@299321e2]" started-at="2026-05-17T13:46:58 EET" name="ElementDisplayedExample" finished-at="2026-05-17T13:46:59 EET" duration-ms="315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ElementDisplayedExample -->
+      </class> <!-- testcase.Testcase1 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
